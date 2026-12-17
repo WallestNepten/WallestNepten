@@ -1,4 +1,4 @@
-![HI-Slop Software](banner.png)
+![HI-Slop Software](Retro%20Computer%20HI-Slop%20Software%20Banner.png)
 
 ## Welcome to HI-Slop Software!
 
@@ -15,4 +15,4 @@ Useful software. Creative experiments. A healthy sense of humor.
 
 **Human intelligence. Artificial assistance. Questionable supervision.**
 
->_•
+`>_•`
