@@ -6,7 +6,7 @@ I'm Wallest Nepten, an independent creator exploring what humans and AI can buil
 
 ### Our Projects
 
-- **Chatter Studio** — Local AI audiobook narration.
+- **[Chatter Studio](https://github.com/WallestNepten/ChatterStudio)** — Local AI audiobook narration.
 - **CueVox** — A digital voice acting studio with character casting and emotional direction. Currently in prototype development.
 
 ### Our Philosophy
