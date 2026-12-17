@@ -1,4 +1,4 @@
-![HI-Slop Software](Retro%Pixel%Computer%Banner.png)
+![HI-Slop Software](Retro%20Pixel%20Computer%20Banner.png)
 
 ## Welcome to HI-Slop Software!
 
