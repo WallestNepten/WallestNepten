@@ -6,7 +6,7 @@ I'm Wallest Nepten, an independent creator exploring what humans and AI can buil
 
 ### Our Projects
 
-- **[Chatter Studio](https://github.com/WallestNepten/ChatterStudio)** — Local AI audiobook narration, voice cloning, and multi-character storytelling. Currently preparing for its final stable release.
+- **[Chatter Studio](https://github.com/WallestNepten/Chatter-Studio)** — Local AI audiobook narration, voice cloning, and multi-character storytelling. Final release available now.
 
 - **Vocal Storycraft** — Our next-generation voice production studio for authors, storytellers, and audiobook creators. Currently in active development.
 
